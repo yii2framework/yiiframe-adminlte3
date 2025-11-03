@@ -1,0 +1,29 @@
+{
+    "name": "yii2framework/yiiframe-adminlte3",
+    "description": "Adminlte3 Background Administration framework resource file for YiiFrame",
+    "type": "yii2-extension",
+    "keywords": ["yii2","extension", "yiiframe", "yiiframework"],
+    "license": "BSD-3-Clause",
+    "support": {
+        "issues": "https://github.com/yii2framework/yiiframe-adminlte3/issues",
+        "source": "https://github.com/yii2framework/yiiframe-adminlte3"
+    },
+    "authors": [
+        {
+            "name": "yii2framework"
+        }
+    ],
+    "require": {
+        "yiisoft/yii2": "~2.0.13"
+    },
+    "autoload": {
+        "psr-4": {
+            "yiiframe\\adminlte3\\": "./src"
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-master": "1.0.x-dev"
+        }
+    }
+}
